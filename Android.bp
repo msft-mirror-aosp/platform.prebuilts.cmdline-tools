@@ -111,9 +111,9 @@ java_import_host {
     jars: [
         "lint-tests.jar",
         "tools/lib/common/tools.common.jar",
-        "tools/lib/external/org/ow2/asm/asm/9.8/asm-9.8.jar",
-        "tools/lib/external/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar",
-        "tools/lib/external/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar",
+        "tools/lib/external/org/ow2/asm/asm/**/asm-*.jar",
+        "tools/lib/external/org/ow2/asm/asm-analysis/**/asm-analysis-*.jar",
+        "tools/lib/external/org/ow2/asm/asm-tree/**/asm-tree-*.jar",
         "tools/lib/layoutlib-api/tools.layoutlib-api.jar",
         "tools/lib/lint/cli/cli.jar",
         "tools/lib/sdk-common/tools.sdk-common.jar",
