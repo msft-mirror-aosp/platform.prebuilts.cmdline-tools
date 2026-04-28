@@ -76,6 +76,15 @@ java_binary_host {
     name: "lint",
     static_libs: ["lint-classpath"],
     wrapper: "tools/bin/lint",
+    // tools that the tools/bin/lint wrapper uses
+    runtime_host_tool_deps: [
+        // TODO(b/475013705): Add awk
+        "sh",
+        "dirname",
+        "basename",
+        "uname",
+        "sed",
+    ],
 }
 
 java_genrule_host {
