@@ -7,7 +7,7 @@
 
   <superproject name="platform/superproject/base" remote="goog" revision="studio-main" />
 
-  <project path="build/bazel" name="platform/build/bazel" revision="d350697a80a5e4c134a53607059423e2240fafc4" />
+  <project path="build/bazel" name="platform/build/bazel" revision="dccff46d96b18fbc798fae237475854d4ae0f9e9" />
 
   <project path="external/android/system/logging" name="platform/system/logging" clone-depth="1" revision="2a8812ee44c811bb0cb7d0f388a355b462c6be81" />
 
@@ -25,9 +25,9 @@
 
   <project path="external/jarjar" name="platform/external/jarjar" revision="741153e06175fbe4c2da2ad2ab8b704d9ab30259" />
 
-  <project path="tools/vendor/redhat-developer/lsp4ij" name="platform/external/redhat-developer/lsp4ij" revision="0b4ef39edd7faa3d56fcf3a43e18d28eda91d7c5" />
+  <project path="tools/vendor/redhat-developer/lsp4ij" name="platform/external/redhat-developer/lsp4ij" revision="6a5664f38d4198bafdae18c8a307176426f200a9" />
 
-  <project path="external/jetbrains/kotlin" name="platform/external/jetbrains/kotlin" revision="7b702ee368a6c2b36cf376630323acc25ed8f56a" />
+  <project path="external/jetbrains/kotlin" name="platform/external/jetbrains/kotlin" revision="0111db9cdf4ed3be9baacae3b9261a3ec89adf3e" />
 
   <project path="external/nanopb-c" name="platform/external/nanopb-c" revision="e90dd6b4b2809aa628e748e134f885683dfa7dba" />
 
@@ -35,7 +35,13 @@
 
   <project path="external/gradle-profiler" name="platform/external/gradle-profiler" revision="0c7c62e5af3904f9ebe5fddcc2dc8eb20716695b" />
 
-  <project path="frameworks/layoutlib" name="platform/frameworks/layoutlib" clone-depth="1" revision="0828f80ee064a62463c81ab8b12970f7789ff6b1" upstream="25Q4-layoutlib-release" groups="notdefault,layoutlib" />
+  <project path="frameworks/layoutlib" name="platform/frameworks/layoutlib" clone-depth="1" revision="b4beaa272a45376fd89b38dd2458338545c265df" upstream="26Q2-layoutlib-release" groups="notdefault,layoutlib" />
+
+  <project path="prebuilts/bazel/darwin-x86_64" name="platform/prebuilts/bazel/darwin-x86_64" clone-depth="1" groups="notdefault,platform-darwin" revision="76141884c9a17789ceea5dbdd583245748fe48e2" />
+
+  <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" clone-depth="1" groups="notdefault,platform-linux" revision="ca67c25d3379fa6fdb798b2167246c44703b150d" />
+
+  <project path="prebuilts/bazel/windows-x86_64" name="platform/prebuilts/bazel/windows-x86_64" clone-depth="1" groups="notdefault,platform-windows" revision="47754504ac56424d8eafb1822a4bbce4ecc7934b" />
 
   <project path="prebuilts/clang/host/darwin-x86" name="platform/prebuilts/clang/host/darwin-x86" clone-depth="1" groups="notdefault,platform-darwin" revision="5078c49e21a6a80247f9af44c2b178a82d402367" />
 
@@ -51,36 +57,30 @@
 
   <project path="prebuilts/python/windows-x86" name="platform/prebuilts/python/windows-x86" clone-depth="1" revision="024196712f1d51a40084a2f2022e55927a4d1ed6" />
 
-  <project path="prebuilts/r8" name="platform/prebuilts/r8" clone-depth="1" revision="843fb9aff3ef7484a12dcc03e3c5498d33c85888" />
+  <project path="prebuilts/r8" name="platform/prebuilts/r8" clone-depth="1" revision="35222888248c4b805e37ed8bf7387d36fa9cffb2" />
 
-  <project path="prebuilts/studio/jdk" name="platform/prebuilts/studio/jdk" clone-depth="1" revision="8fece00702813273af76cd7dec33921cb53a2ce3" />
+  <project path="prebuilts/studio/jdk" name="platform/prebuilts/studio/jdk" clone-depth="1" revision="ef8eb5e45b1ec2794d21e1745fa1b91b42b1560d" />
 
-  <project path="prebuilts/studio/layoutlib" name="platform/prebuilts/studio/layoutlib" clone-depth="1" revision="f90922db67683d933764a843d6e9745ebbebcc2e" />
+  <project path="prebuilts/studio/layoutlib" name="platform/prebuilts/studio/layoutlib" clone-depth="1" revision="63518d03abfa398adc4d6de5f07553831380b3ae" />
 
-  <project path="prebuilts/studio/skiaparser" name="platform/prebuilts/studio/skiaparser" clone-depth="1" revision="5dedf7745acd87c20c7c7112ee264edb014f830b" />
+  <project path="prebuilts/tools" name="platform/prebuilts/tools" clone-depth="1" revision="0d332aefbc7eb81757d14b167f33c09f7cb7dd4b" />
 
-  <project path="prebuilts/tools" name="platform/prebuilts/tools" clone-depth="1" revision="fa3c73815e1080e63c5422701032776059ee59b6" />
+  <project path="tools/adt/idea" name="platform/tools/adt/idea" revision="67ee6bea87875be0fe78e242bd4d28c1266be4b7" />
 
-  <project path="tools/adt/idea" name="platform/tools/adt/idea" revision="b8931894e3df8385d4dd83f9fcd31388aae09fd6" />
+  <project path="tools/gpu-profiler/idea" name="platform/tools/gpu-profiler/idea" revision="501861d89e15881360ad67e8b61e233bec99cd50" />
 
-  <project path="tools/gpu-profiler/idea" name="platform/tools/gpu-profiler/idea" revision="5d76cca304a62aac222dea1233c66dc3440d7e94" />
+  <project path="tools/analytics-library" name="platform/tools/analytics-library" revision="bac1a5e555a2c88aceaa4fb3a3bf8a68c45413da" />
 
-  <project path="tools/analytics-library" name="platform/tools/analytics-library" revision="ff767b6728c2965c34c7893ad95f57e88a14608a" />
-
-  <project path="tools/apksig" name="platform/tools/apksig" revision="279d0d7437c83af7aa90c720c7c2ff53a847734e" />
+  <project path="tools/apksig" name="platform/tools/apksig" revision="2347523d2de9b01ac2e783457a07172629759272" />
 
   <project path="tools/apkzlib" name="platform/tools/apkzlib" revision="ace17e8dbeb7dc9d67520609bb000bc5bbce8c7b" />
 
   <project path="tools/assets" name="assets/android-studio-ux-assets" clone-depth="1" revision="12cb5d3f886788b74450295f62da9d7517e7ba94" />
 
-  <project path="tools/base" name="platform/tools/base" revision="21b614add3a83b50cfa90b4649069e1116c6da87">
-    <linkfile dest="AGENTS.md" src="agent/toplevel.AGENTS.md" />
-
+  <project path="tools/base" name="platform/tools/base" revision="8a82dcfec1f68298b30ceb34967538b677715f42">
     <linkfile dest="tools/BUILD.bazel" src="bazel/tools.BUILD.bazel" />
 
     <linkfile dest="BUILD.bazel" src="bazel/toplevel.BUILD.bazel" />
-
-    <linkfile dest="WORKSPACE" src="bazel/toplevel.WORKSPACE" />
 
     <linkfile dest="MODULE.bazel" src="bazel/toplevel.MODULE.bazel" />
 
@@ -98,12 +98,10 @@
 
     <linkfile dest="prebuilts/studio/sdk/README.md" src="bazel/sdk/prebuilts.studio.sdk.README.md" />
 
-    <linkfile dest="prebuilts/clang/studio-extra/wrapped_ar.darwin" src="bazel/toolchains/darwin/wrapped_ar" />
-
     <linkfile dest="tools/vendor.MODULE.bazel" src="bazel/bzlmod/vendor/vendor.MODULE.bazel" />
 </project>
 
-  <project path="tools/buildSrc" name="platform/tools/buildSrc" revision="74cbaaf66a764dfdd42864628915547829275731">
+  <project path="tools/buildSrc" name="platform/tools/buildSrc" revision="90493e7564f742f6588dc9800fa70b1f54ca1078">
     <linkfile dest="tools/build.gradle" src="base/build.gradle" />
 
     <linkfile dest="tools/gradle.properties" src="base/gradle.properties" />
@@ -115,65 +113,59 @@
     <copyfile dest="tools/gradlew.bat" src="base/gradlew.bat" />
 </project>
 
-  <project path="tools/data-binding" name="platform/frameworks/data-binding" revision="7023c7cad486957b6b62a21215112d4edda6fb00" />
+  <project path="tools/data-binding" name="platform/frameworks/data-binding" revision="509476aca5d209ef7f7f171afcaf539a0990cb5a" />
 
-  <project path="tools/emulator" name="platform/tools/emulator" revision="0574ccb60cc996d93ec9cb84610f9d8ef70dc2f9" />
+  <project path="tools/emulator" name="platform/tools/emulator" revision="994e43afca7c779550e4d06364b9f10c8d8b4291" />
 
   <project path="tools/external/bazelbuild-rules-kotlin" name="platform/tools/external/bazelbuild-rules-kotlin" revision="cab5eaffc2012dfe46260c03d6419c0d2fa10be0" />
 
   <project path="tools/external/fat32lib" name="platform/tools/external/fat32lib" revision="8c68508ebf1aee1c2e025f0646af61f8cd49d2bc" />
 
-  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="46bb1392b3d94b2d42837d5ba197cb23ea4524bd" />
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="e942fbcb23ef9a1eaac58d3342c17af65a911ca2" />
 
-  <project path="tools/gradle" name="platform/tools/gradle" revision="f0cb703775e703eb768e40fc4759a25b3d6a3616" />
+  <project path="tools/gradle" name="platform/tools/gradle" revision="6cf0ef72542ec050ec05aa4f8465c8ec79292c5a" />
 
-  <project path="tools/gradle-recipes" name="platform/tools/gradle-recipes" revision="6ac596986096a522883f6997b1d110e05ce1c60c" />
+  <project path="tools/gradle-recipes" name="platform/tools/gradle-recipes" revision="9b12b9aaa4b5b46f12f4e432d1b01111646c82c6" />
 
-  <project path="tools/idea" name="platform/tools/idea" revision="eefd74db9c5c85c1a7a1f1e781bce6db068dc6fc" />
+  <project path="tools/idea" name="platform/tools/idea" revision="7af791590659831aec3ced10c6a7369317f391dd" />
 
   <project path="tools/repohooks" name="platform/tools/repohooks" revision="0fb77fc2afe39c17beb048b26d4a9d8fc7cefb60" />
 
-  <project path="tools/studio/google/cloud/testing" name="platform/tools/studio/google/cloud/testing" revision="b3e84a4db14d2eb02245b49db57240eb6a9cc0da" />
+  <project path="tools/studio/google/cloud/testing" name="platform/tools/studio/google/cloud/testing" revision="97bc845cb8292aef7391ac5cc7c5208c7604b0e6" />
 
-  <project path="external/freetype" name="platform/external/freetype" revision="79a891584db4954fde21ebf3a6fa30aa92137332" />
+  <project path="tools/vendor/adt_infra_internal" name="platform/tools/adt_infra_internal" groups="adt-infra" revision="78b48f93ee37d94a6040ccf581b12d7f16a9b5af" />
 
-  <project path="external/libpng" name="platform/external/libpng" revision="0b990ae9ea946846bf13c5fcc1f266d39fb092aa" />
+  <project path="tools/vendor/google" name="platform/tools/vendor/google" revision="242416042607259369fa67822433dd9b406fc524" />
 
-  <project path="external/skia" name="platform/external/skia" revision="cf40d2210f3c215aad6dc0f641c32bb3f99e8332" clone-depth="1" />
+  <project path="tools/vendor/google3/aswb" name="platform/tools/vendor/google3/aswb" revision="c277c7634833fb6ff1eb1e55d706c029af72a7bd" />
 
-  <project path="tools/vendor/adt_infra_internal" name="platform/tools/adt_infra_internal" groups="adt-infra" revision="98e20b2e34ff16a8acd293b4d6c1ff9f9fe78f7d" />
+  <project path="tools/vendor/intellij/cidr" name="platform/tools/vendor/intellij/cidr" revision="fc6a78b86dbb4a29c7790fb9093edb227332c2ea" />
 
-  <project path="tools/vendor/google" name="platform/tools/vendor/google" revision="9a9f18c11a8e9628f618c42535e795ca29d38a33" />
+  <project path="tools/vendor/robo" name="platform/tools/vendor/robo" revision="06b63b042a6cc2a9ae226ce7ca17c5b88a243a88" />
 
-  <project path="tools/vendor/google3/aswb" name="platform/tools/vendor/google3/aswb" revision="5fb4b27ffc733df1bf42e1768deea335bd0c4752" />
-
-  <project path="tools/vendor/intellij/cidr" name="platform/tools/vendor/intellij/cidr" revision="7378433dc3d13874e661a99a57822fc9137c0d81" />
-
-  <project path="tools/vendor/robo" name="platform/tools/vendor/robo" revision="2e0df91b41a8cec014eef664e399213088a804f3" />
-
-  <project path="tools/profiler" name="platform/tools/profiler" revision="a965e048314edfee2309fc0efed0f2f203cd7cbb" />
+  <project path="tools/profiler" name="platform/tools/profiler" revision="7cce151a62e14111a2e724717e47431e98cebe3c" />
 
   <project path="tools/vendor/ggml-org/llama.cpp" name="platform/external/ggml-org/llama.cpp" revision="0c5016e023cd308833d194ed52a2f3d08614e3bf" />
 
-  <project path="tools/vendor/modelcontextprotocol/kotlin-sdk" name="platform/external/modelcontextprotocol/kotlin-sdk" revision="465e6d87403dd82a224060b05e5d2e54c5b86122" />
+  <project path="tools/vendor/modelcontextprotocol/kotlin-sdk" name="platform/external/modelcontextprotocol/kotlin-sdk" revision="57b14cec3f086ff9c316b30da4cf7a5880d9d400" />
 
   <project path="prebuilts/android-emulator" name="platform/prebuilts/android-emulator" clone-depth="1" revision="a94fe198aff9dfa41798eb833b18c836adcdfda2" />
 
   <project path="prebuilts/remoteexecution-client" name="platform/prebuilts/remoteexecution-client" revision="0677839e153aac2f0fd3b1eda979416641e22ba7" clone-depth="1" />
 
-  <project path="prebuilts/studio/buildbenchmarks" name="platform/tools/vendor/google_prebuilt/buildbenchmarks" clone-depth="1" revision="a74f0bb9b22b5038440e3b7671311b481ad54a97" />
+  <project path="prebuilts/studio/buildbenchmarks" name="platform/tools/vendor/google_prebuilt/buildbenchmarks" clone-depth="1" revision="d32c5ef73e5cd72fb00f6881156a62e77b04d2db" />
 
-  <project path="prebuilts/studio/evalprojects" name="platform/tools/vendor/google_prebuilt/evalprojects" clone-depth="1" revision="5abe1f595c4249a7b90c5ea7fb841b40556e4ead" />
+  <project path="prebuilts/studio/evalprojects" name="platform/tools/vendor/google_prebuilt/evalprojects" clone-depth="1" revision="e484447bb4077d9e49b2443db5fe19aea7d88e75" />
 
-  <project path="prebuilts/studio/intellij-sdk" name="platform/tools/vendor/google_prebuilts/studio/intellij-sdk" clone-depth="1" revision="a9b62e7d133ff9ead5adc9f94723d34a76f9c3d4" />
+  <project path="prebuilts/studio/intellij-sdk" name="platform/tools/vendor/google_prebuilts/studio/intellij-sdk" clone-depth="1" revision="07f1e6d620d93b845d939da80b9136cf07b6b3b8" />
 
-  <project path="prebuilts/studio/sdk/darwin" name="platform/tools/vendor/google_prebuilts/studio/sdk/darwin" clone-depth="1" groups="notdefault,platform-darwin" revision="34d94cd229aaa19fad66f538fbb27768f33ac22c" />
+  <project path="prebuilts/studio/sdk/darwin" name="platform/tools/vendor/google_prebuilts/studio/sdk/darwin" clone-depth="1" groups="notdefault,platform-darwin" revision="dd94fc5cbb6f6c2f1ebe291092d100103700b65a" />
 
-  <project path="prebuilts/studio/sdk/linux" name="platform/tools/vendor/google_prebuilts/studio/sdk/linux" clone-depth="1" groups="notdefault,platform-linux" revision="6eb9c3031fc6593f6936d4864df7e106bd767314" />
+  <project path="prebuilts/studio/sdk/linux" name="platform/tools/vendor/google_prebuilts/studio/sdk/linux" clone-depth="1" groups="notdefault,platform-linux" revision="774c0e6e7c9b1dfbe2f404fe6b058a3859f422d9" />
 
   <project path="prebuilts/studio/sdk/remote" name="platform/tools/google_prebuilts/studio/sdk/remote" clone-depth="1" revision="320b7520f0b9bcb334f11ecccb83606b096e0718" />
 
-  <project path="prebuilts/studio/sdk/windows" name="platform/tools/vendor/google_prebuilts/studio/sdk/windows" clone-depth="1" groups="notdefault,platform-windows" revision="e02745913acc4704c4df5d823432d1fb2b325990" />
+  <project path="prebuilts/studio/sdk/windows" name="platform/tools/vendor/google_prebuilts/studio/sdk/windows" clone-depth="1" groups="notdefault,platform-windows" revision="15286add6201b588456b61cc7beabea62f02d278" />
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
 </manifest>
