@@ -1009,7 +1009,7 @@ license.NOTICE
 Notices for file(s):
 javax.inject.javax.inject_license.NOTICE
 com.beust.jcommander_license.NOTICE
-org.codehaus.groovy.groovy_license.NOTICE
+org.apache.groovy.groovy_license.NOTICE
 ------------------------------------------------------------
 
                                  Apache License
